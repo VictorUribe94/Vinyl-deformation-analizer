@@ -14,8 +14,8 @@ namespace Vinyl_deformation_analizer.Clases
 
         static string servidor = "GUADSSQL01";
         static string bd = "TCMXMfgCtrl";
-        static string usuario = "AlanFlores";
-        static string password = "AlanF.01092023";
+        static string usuario = "User";
+        static string password = "Password";
 
         string cadena_conexion = "server=" + servidor + ";" + "user id=" + usuario + ";" + "password=" + password + ";" +
             "database=" + bd + ";";
